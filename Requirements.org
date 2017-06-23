@@ -1,4 +1,4 @@
-  * User: "As a user I want to..."
+* User: "As a user I want to..."
 1. View the weather
     - Select from various weather formats (7 day, 24 hour, ect)
 2. View traffic
