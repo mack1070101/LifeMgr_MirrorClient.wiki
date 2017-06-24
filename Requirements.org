@@ -14,4 +14,5 @@
 12. Pull news from various RSS Sources
 13. View something in the User defined box
     - Live streams or a Traffic map
+14. View a calendar, and have it integrate with my Google Calendar if necessary
 * Administrator: "As an administrator I want to..."
