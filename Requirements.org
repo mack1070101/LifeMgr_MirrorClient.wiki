@@ -15,4 +15,10 @@
 13. View something in the User defined box
     - Live streams or a Traffic map
 14. View a calendar, and have it integrate with my Google Calendar if necessary
+15. Create a new account
+16. Delete an account
+17. Create a new note (of all types)
+18. Delete a note of all types
+19. Edit a note of all type
+
 * Administrator: "As an administrator I want to..."
